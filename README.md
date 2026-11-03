@@ -62,7 +62,7 @@ Welcome to my collection of Google Colab and Kaggle notebooks for various AI too
 1. Click the "Open in Colab" or "Kaggle" badge next to the notebook you want to use.
 2. This will open the notebook in Google Colab or Kaggle.
 3. For Colab: Connect to a GPU runtime (**Runtime -> Change runtime type -> T4 GPU**).
-4. For Kaggle: Set **Settings -> Accelerator -> GPU P100 x1** and turn on **Internet**.
+4. For Kaggle: Set **Settings -> Accelerator -> GPU T4 x2** and turn on **Internet**.
 5. Run the cells in order.
 
 ## Contributing
